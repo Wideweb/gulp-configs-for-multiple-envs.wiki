@@ -7,8 +7,7 @@ This file hold information about the following:
 1. an object containing all the options for each gulp plugin.
 
 ## Gulp task 'constants'
-Auto-generate the Constants File
-Read in the constants object from the configuration and generate the code for the constants file.
+Auto-generate the Constants File. Read in the constants object from the configuration and generate the code for the constants file.
 
 ## Run Your Build
 
