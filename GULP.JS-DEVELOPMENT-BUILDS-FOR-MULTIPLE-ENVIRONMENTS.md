@@ -1,4 +1,4 @@
-## configuration file
+## config.js
 This file hold information about the following:
 
 1. the source and destination paths for your build;
