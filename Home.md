@@ -15,6 +15,6 @@ This file hold information about the following:
 
 ## Run Your Build
 
-* gulp build --env=development
-* gulp build --env=staging
-* gulp build --env=production
+* gulp default --env=development
+* gulp default --env=staging
+* gulp default --env=production
